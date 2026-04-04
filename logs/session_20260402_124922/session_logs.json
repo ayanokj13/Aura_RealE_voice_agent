@@ -1,3 +1,0 @@
-{"timestamp": "2026-04-02T12:49:25.355045", "type": "system", "data": "call_started"}
-{"timestamp": "2026-04-02T12:49:27.348536", "type": "system", "data": "call_ended_by_user"}
-{"timestamp": "2026-04-02T12:49:27.910388", "type": "metadata", "data": "{\"type\": \"Metadata\", \"transaction_key\": \"deprecated\", \"request_id\": \"882e3438-6776-4aa7-b45d-ea8f7d0eec10\", \"sha256\": \"5685cff3749fe533a7405147b7710b2e86d16b563603460d2cfaca1e77368e23\", \"created\": \"2026-04-02T07:19:25.399Z\", \"duration\": 1.536375, \"channels\": 1, \"models\": [\"40bd3654-e622-47c4-a111-63a61b23bfe8\"], \"model_info\": {\"40bd3654-e622-47c4-a111-63a61b23bfe8\": {\"name\": \"general-nova-3\", \"version\": \"2025-04-17.21547\", \"arch\": \"nova-3\"}}}"}

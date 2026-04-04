@@ -1,5 +1,0 @@
-[06:43:48] Aura: Hi Rohan Sharma, welcome back to AI real estate! Are you still looking for a property today?
-[06:44:01] User: Yes. Exactly. Do you have anything in Bangalore?
-[06:44:03] Aura: This premium garden villa in Whitefield, Bangalore, is 300 sq.m with 4 bedrooms, 4 bathrooms, and is priced at 35 cr. Are you interested in learning more about this villa?
-[06:44:24] User: That sounds good, but I also need to speak to a human about the legal paperwork.
-[06:44:24] Aura: I'll get everything sorted, Rohan. Thank you for your call today. Bye for now!

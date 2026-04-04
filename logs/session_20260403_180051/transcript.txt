@@ -1,4 +1,0 @@
-[18:00:53] User: Hello, I am calling about real estate.
-[18:00:54] Aura: Hi there, my name's Aura. I'm here to help you with your real estate needs. What's your name so I can update your profile?
-[18:01:10] User: Oh, my name is dear. I'm looking for a problem.
-[18:01:11] Aura: It looks like there may be a slight issue with our connection. To better assist you, let's start fresh. Can you please repeat your name and what you're looking for in a real estate situation, and how soon you need to find it?<function=update_lead_profile>{"name": "Dear",}</function>

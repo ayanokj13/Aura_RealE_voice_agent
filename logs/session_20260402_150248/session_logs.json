@@ -1,8 +1,0 @@
-{"timestamp": "2026-04-02T15:02:51.177733", "type": "system", "data": "call_started"}
-{"timestamp": "2026-04-02T15:03:01.739292", "type": "db_search", "data": {"location": "Mumbai", "extra_filters": {"intent": "search", "timeline": ""}}}
-{"timestamp": "2026-04-02T15:03:07.829928", "type": "audio_event", "data": "barge_in_interruption"}
-{"timestamp": "2026-04-02T15:04:10.012524", "type": "db_search", "data": {"location": "Mumbai", "extra_filters": {"budget": "", "timeline": ""}}}
-{"timestamp": "2026-04-02T15:04:27.526288", "type": "db_search", "data": {"location": "Mumbai", "extra_filters": {"budget": "", "intent": "", "property_id": "26901207-ee90-4550-82c8-26f90465fa11", "timeline": ""}}}
-{"timestamp": "2026-04-02T15:04:37.438619", "type": "system", "data": "call_ended_by_user"}
-{"timestamp": "2026-04-02T15:04:37.453250", "type": "telegram_message", "data": {"content_preview": "\ud83c\udfe0 *Property Details Summary:*\n\n\u2022 *Name*: The Azure"}}
-{"timestamp": "2026-04-02T15:04:41.207228", "type": "metadata", "data": "{\"type\": \"Metadata\", \"transaction_key\": \"deprecated\", \"request_id\": \"8c607a7a-a4e0-4387-9e3b-6aa758575c03\", \"sha256\": \"3d46b9864bd1b786409cfeed876fdfbffa63cdaa245a414ca68036f9bcea66fa\", \"created\": \"2026-04-02T09:32:51.838Z\", \"duration\": 109.08263, \"channels\": 1, \"models\": [\"40bd3654-e622-47c4-a111-63a61b23bfe8\"], \"model_info\": {\"40bd3654-e622-47c4-a111-63a61b23bfe8\": {\"name\": \"general-nova-3\", \"version\": \"2025-04-17.21547\", \"arch\": \"nova-3\"}}}"}

@@ -1,8 +1,0 @@
-{"timestamp": "2026-04-02T13:16:12.871369", "type": "system", "data": "call_started"}
-{"timestamp": "2026-04-02T13:16:23.297734", "type": "db_search", "data": {"location": "Mumbai"}}
-{"timestamp": "2026-04-02T13:16:48.025774", "type": "crm_lead_update", "data": {"budget": "2.5 Crores", "timeline": "N/A", "intent": "Investment"}}
-{"timestamp": "2026-04-02T13:16:55.546534", "type": "audio_event", "data": "barge_in_interruption"}
-{"timestamp": "2026-04-02T13:16:56.826566", "type": "crm_lead_update", "data": {"budget": "2.5 Crores", "timeline": "3 months", "intent": "Investment"}}
-{"timestamp": "2026-04-02T13:17:31.116633", "type": "error", "data": {"context": "ai_logic", "error": "get_property() got an unexpected keyword argument 'budget'"}}
-{"timestamp": "2026-04-02T13:18:46.818673", "type": "system", "data": "call_ended_by_user"}
-{"timestamp": "2026-04-02T13:18:47.469552", "type": "metadata", "data": "{\"type\": \"Metadata\", \"transaction_key\": \"deprecated\", \"request_id\": \"d69e63c4-bb6e-4d93-9220-f612dd507364\", \"sha256\": \"705d2f2b455928f62380e535ae79aaefa79f8c9e5c776db4ff5ffaf3d27dfd30\", \"created\": \"2026-04-02T07:46:13.062Z\", \"duration\": 153.6375, \"channels\": 1, \"models\": [\"40bd3654-e622-47c4-a111-63a61b23bfe8\"], \"model_info\": {\"40bd3654-e622-47c4-a111-63a61b23bfe8\": {\"name\": \"general-nova-3\", \"version\": \"2025-04-17.21547\", \"arch\": \"nova-3\"}}}"}

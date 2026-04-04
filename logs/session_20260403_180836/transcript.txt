@@ -1,4 +1,0 @@
-[18:08:39] User: Hello, I am calling about real estate.
-[18:08:40] Aura: Hi, my name is Aura. What's yours? Are you looking to buy or sell a property?
-[18:08:57] User: Hello. My name is Kabir. I'm looking for a flathead poncho.
-[18:08:58] Aura: I'm helping with real estate, not fashion, Kabir. Could you please tell me what I can help you with in terms of buying or selling a property?
