@@ -1,0 +1,6 @@
+[07:37:22] Aura: Hi, thanks for calling Haztech real estate. I'm Aura. Who am I speaking with today?
+[07:37:37] User: Hi. My name is Erin. I'm looking for a flat in Delhi.
+[07:37:38] Aura: Hi Erin, I've found a cozy 2 BHK flat in Dwarka, Delhi.
+[07:37:49] User: My budget is about 1 crore.
+[07:37:51] Aura: Erin, I've updated your profile and I'm showing a 2 BHK flat in Dwarka within your budget of 1 crore.
+[07:38:06] User: Okay. Send me the details.

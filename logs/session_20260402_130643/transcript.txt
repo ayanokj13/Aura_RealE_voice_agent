@@ -1,0 +1,8 @@
+[13:06:51] User: I'm looking for a place in Mumbai.
+[13:06:59] Aura: I've retrieved some properties in Mumbai for you. Can you please let me know your budget range for the home you're interested in?
+[13:07:23] User: Budget is strictly 2.5 crores. And I'm buying it for investment.
+[13:07:24] Aura: Based on your preferences, I've filtered the properties in Mumbai within your budget range of 2.5 crores. Would you like me to show you the options?
+[13:07:34] User: Wait. I also need to move in within next three months.
+[13:07:35] Aura: Considering your updated timeline, I'll re-filter the properties in Mumbai, within your budget range of 2.5 crores and suitable for investment. Let's see the available options. 
+
+<function=get_property>{"location":"Mumbai","budget":"2.5 Crores","timeline":"next 3 months","bhk":"all","type":"investment"}</function>

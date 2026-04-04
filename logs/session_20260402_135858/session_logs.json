@@ -1,0 +1,4 @@
+{"timestamp": "2026-04-02T13:59:00.937734", "type": "system", "data": "call_started"}
+{"timestamp": "2026-04-02T13:59:11.007905", "type": "db_search", "data": {"location": "DC", "extra_filters": {}}}
+{"timestamp": "2026-04-02T13:59:34.861331", "type": "error", "data": {"context": "ai_logic", "error": "Error code: 400 - {'error': {'message': 'tool call validation failed: parameters for tool update_lead_profile did not match schema: errors: [`/budget`: expected string, but got null, `/timeline`: expected string, but got null]', 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '<function=update_lead_profile>{\"budget\": null, \"intent\": \"investment\", \"timeline\": null}</function>'}}"}}
+{"timestamp": "2026-04-02T13:59:38.592914", "type": "system", "data": "call_ended_by_user"}

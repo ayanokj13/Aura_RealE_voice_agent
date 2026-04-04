@@ -1,0 +1,7 @@
+{"timestamp": "2026-04-02T13:06:46.118329", "type": "system", "data": "call_started"}
+{"timestamp": "2026-04-02T13:06:52.223634", "type": "db_search", "data": {"location": "Mumbai"}}
+{"timestamp": "2026-04-02T13:07:24.492961", "type": "crm_lead_update", "data": {"budget": "2.5 Crores", "timeline": "flexible", "intent": "investment"}}
+{"timestamp": "2026-04-02T13:07:27.329191", "type": "error", "data": {"context": "tts", "error": "[Errno 13] Permission denied: 'response.mp3'"}}
+{"timestamp": "2026-04-02T13:07:34.906478", "type": "crm_lead_update", "data": {"budget": "2.5 Crores", "timeline": "next 3 months", "intent": "investment"}}
+{"timestamp": "2026-04-02T13:07:43.193020", "type": "error", "data": {"context": "tts", "error": "[Errno 13] Permission denied: 'response.mp3'"}}
+{"timestamp": "2026-04-02T13:08:10.725718", "type": "system", "data": "call_ended_by_user"}

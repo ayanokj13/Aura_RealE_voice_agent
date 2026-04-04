@@ -1,0 +1,5 @@
+[06:48:07] Aura: Hi Rohan Sharma, welcome back to AI real estate! Are you still looking for a property today?
+[06:48:20] User: Yes. Hi. Do you have anything in Bangalore?
+[06:48:21] Aura: This Premium Garden Villa is in the heart of Whitefield, has 4 bedrooms, and a spacious private garden. Would you like more details?
+[06:48:37] User: Sounds good. But I also need to speak to a human about the legal paperwork.
+[06:48:38] Aura: It's been a pleasure, Rohan. I'll transfer you now. Please wait for the agent to call you back. Is there anything else I can do for you before we hang up?

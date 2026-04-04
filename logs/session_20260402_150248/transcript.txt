@@ -1,0 +1,8 @@
+[15:03:00] User: I'm looking for a place in Mumbai.
+[15:03:03] Aura: What type of property are you looking for? A flat or a house in Mumbai?
+[15:03:07] User: I'm looking for a place in
+[15:03:08] Aura: I'll need to know more about what you're looking for. What's your budget for this place?
+[15:04:09] User: What are the available properties?
+[15:04:11] Aura: This penthouse is available. Would you like more info on it?
+[15:04:26] User: Yes.
+[15:04:28] Aura: It's a 3BHK with a price tag of 12 Crores. When are you looking to move in?

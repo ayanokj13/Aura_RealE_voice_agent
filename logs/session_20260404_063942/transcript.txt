@@ -1,0 +1,3 @@
+[06:39:44] Aura: Hi, thanks for calling AI real estate. I'm Aura. Who am I speaking with today?
+[06:40:04] User: Exactly. Do you have anything in Bangalore?
+[06:40:05] Aura: We have a 4 BHK villa available in Whitefield, Bangalore. Would you like to know more about it?

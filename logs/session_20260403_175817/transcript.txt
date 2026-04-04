@@ -1,0 +1,3 @@
+[17:58:20] User: Hello, I am calling about real estate.
+[17:58:22] Aura: Hi there, I'm Aura with Haztech Real Estate.  Could you please tell me your name so I can assist you better?
+[17:58:36] User: Hi. My name is Kabil, and I'm looking for a flat in bench room.

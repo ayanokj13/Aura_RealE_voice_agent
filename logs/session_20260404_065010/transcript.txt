@@ -1,0 +1,5 @@
+[06:50:12] Aura: Hi, thanks for calling AI real estate. I'm Aura. Who am I speaking with today?
+[06:50:26] User: Hi. My name is Aman. I'm looking for a flat in Delhi.
+[06:50:27] Aura: So Aman, I've got a flat in Delhi that caught my eye, 2 BHK in Dwarka, close to the metro station, priced at 8.5 crores.
+[06:50:56] User: My budget is about 9 crore. Send me the details.
+[06:50:57] Aura: The property I mentioned earlier is slightly above your budget. I can try and find something similar with a bit of a compromise. Would you like me to do that?

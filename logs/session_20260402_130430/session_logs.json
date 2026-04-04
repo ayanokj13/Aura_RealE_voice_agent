@@ -1,0 +1,4 @@
+{"timestamp": "2026-04-02T13:04:32.702001", "type": "system", "data": "call_started"}
+{"timestamp": "2026-04-02T13:05:14.538070", "type": "db_search", "data": {"location": "the city you mentioned"}}
+{"timestamp": "2026-04-02T13:05:37.408048", "type": "error", "data": {"context": "tts", "error": "[Errno 13] Permission denied: 'response.mp3'"}}
+{"timestamp": "2026-04-02T13:05:37.858918", "type": "system", "data": "call_ended_by_user"}
